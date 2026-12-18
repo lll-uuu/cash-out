@@ -1,0 +1,1479 @@
+{
+ "generatedAt": "2026-12-18T15:53:10.559Z",
+ "close": 1792958400,
+ "groups": [
+  {
+   "label": "Grandes apostadores (todos)",
+   "wallets": 784,
+   "active": 718,
+   "activePct": 91.6,
+   "silent": 66,
+   "silentPct": 8.4,
+   "elsewhere": 492,
+   "elsewherePct": 62.8,
+   "quiet14": 359,
+   "volume": 287728393,
+   "volumePerActive": 400736,
+   "redeemed": 203,
+   "redeemedBrUsd": 11766281,
+   "soldBrAfter": 428,
+   "spain": {
+    "wallets": 199,
+    "usd": 3640854
+   },
+   "medianLast": "2026-12-04",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 313,
+     "usd": 66517397,
+     "share": 23.1
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 396,
+     "usd": 56602271,
+     "share": 19.7
+    },
+    {
+     "area": "Outros",
+     "wallets": 399,
+     "usd": 49014529,
+     "share": 17
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 370,
+     "usd": 46903721,
+     "share": 16.3
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 575,
+     "usd": 24244619,
+     "share": 8.4
+    },
+    {
+     "area": "Economia",
+     "wallets": 254,
+     "usd": 20931702,
+     "share": 7.3
+    },
+    {
+     "area": "Cripto",
+     "wallets": 232,
+     "usd": 10935882,
+     "share": 3.8
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 254,
+     "usd": 5803074,
+     "share": 2
+    },
+    {
+     "area": "Espanha",
+     "wallets": 199,
+     "usd": 3640854,
+     "share": 1.3
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 205,
+     "usd": 2878783,
+     "share": 1
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 143,
+     "usd": 255560,
+     "share": 0.1
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 562,
+     "usd": 23687926
+    },
+    {
+     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+     "wallets": 192,
+     "usd": 9597616
+    },
+    {
+     "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+     "wallets": 160,
+     "usd": 14193816
+    },
+    {
+     "title": "Will the Republicans win the Texas Senate race in 2026?",
+     "wallets": 128,
+     "usd": 3074785
+    },
+    {
+     "title": "Will Yashar win the most seats in the 2026 Israeli legislative election?",
+     "wallets": 127,
+     "usd": 3847493
+    },
+    {
+     "title": "Will David Lisnard win the 2027 French presidential election?",
+     "wallets": 123,
+     "usd": 2183175
+    },
+    {
+     "title": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+     "wallets": 122,
+     "usd": 1777320
+    },
+    {
+     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
+     "wallets": 120,
+     "usd": 2781054
+    },
+    {
+     "title": "Will the Republicans win the Michigan Senate race in 2026?",
+     "wallets": 116,
+     "usd": 2180461
+    },
+    {
+     "title": "Will Republicans win Alaska, and lose Iowa, Kansas, Maine, Michigan, Ohio, and Texas?",
+     "wallets": 114,
+     "usd": 3591375
+    },
+    {
+     "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
+     "wallets": 110,
+     "usd": 1944832
+    },
+    {
+     "title": "Will Harry Kane win the 2026 Ballon d'Or?",
+     "wallets": 109,
+     "usd": 2977618
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 75019912
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 46400298
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 23841234
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 20615335
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 27032004
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 23788012
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 40176941
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 30854656
+    }
+   ],
+   "capped": 107
+  },
+  {
+   "label": "…só Flávio",
+   "wallets": 248,
+   "active": 211,
+   "activePct": 85.1,
+   "silent": 37,
+   "silentPct": 14.9,
+   "elsewhere": 89,
+   "elsewherePct": 35.9,
+   "quiet14": 159,
+   "volume": 21017227,
+   "volumePerActive": 99608,
+   "redeemed": 13,
+   "redeemedBrUsd": 131264,
+   "soldBrAfter": 101,
+   "spain": {
+    "wallets": 19,
+    "usd": 209857
+   },
+   "medianLast": "2026-10-26",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 46,
+     "usd": 7698977,
+     "share": 36.6
+    },
+    {
+     "area": "Outros",
+     "wallets": 56,
+     "usd": 2425003,
+     "share": 11.5
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 51,
+     "usd": 2336265,
+     "share": 11.1
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 46,
+     "usd": 1969371,
+     "share": 9.4
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 183,
+     "usd": 1921133,
+     "share": 9.1
+    },
+    {
+     "area": "Economia",
+     "wallets": 26,
+     "usd": 1696934,
+     "share": 8.1
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 28,
+     "usd": 1313974,
+     "share": 6.3
+    },
+    {
+     "area": "Cripto",
+     "wallets": 31,
+     "usd": 1267279,
+     "share": 6
+    },
+    {
+     "area": "Espanha",
+     "wallets": 19,
+     "usd": 209857,
+     "share": 1
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 19,
+     "usd": 148972,
+     "share": 0.7
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 17,
+     "usd": 29461,
+     "share": 0.1
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 182,
+     "usd": 1875316
+    },
+    {
+     "title": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+     "wallets": 17,
+     "usd": 169757
+    },
+    {
+     "title": "Will Lamine Yamal win the 2026 Ballon d'Or?",
+     "wallets": 15,
+     "usd": 231020
+    },
+    {
+     "title": "Will Bitcoin reach $90,000 by December 31, 2026?",
+     "wallets": 14,
+     "usd": 497813
+    },
+    {
+     "title": "FC København vs. FC Lugano: Both Teams to Score AND Spread: FC København (-1.5)",
+     "wallets": 14,
+     "usd": 257490
+    },
+    {
+     "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+     "wallets": 13,
+     "usd": 1090051
+    },
+    {
+     "title": "Will Flávio Bolsonaro win the second round of the 2026 Brazilian presidential election by less than 4%?",
+     "wallets": 13,
+     "usd": 34839
+    },
+    {
+     "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+     "wallets": 12,
+     "usd": 608059
+    },
+    {
+     "title": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+     "wallets": 11,
+     "usd": 36268
+    },
+    {
+     "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+     "wallets": 10,
+     "usd": 213685
+    },
+    {
+     "title": "2026 Balance of Power: D Senate, D House",
+     "wallets": 10,
+     "usd": 188543
+    },
+    {
+     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
+     "wallets": 10,
+     "usd": 26812
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 5453005
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 3440314
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 2462952
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 2162545
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 2202406
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 1843449
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 2185924
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 1266633
+    }
+   ],
+   "capped": 10
+  },
+  {
+   "label": "…só Lula",
+   "wallets": 141,
+   "active": 124,
+   "activePct": 87.9,
+   "silent": 17,
+   "silentPct": 12.1,
+   "elsewhere": 116,
+   "elsewherePct": 82.3,
+   "quiet14": 33,
+   "volume": 123680412,
+   "volumePerActive": 997423,
+   "redeemed": 94,
+   "redeemedBrUsd": 8073332,
+   "soldBrAfter": 62,
+   "spain": {
+    "wallets": 48,
+    "usd": 1621823
+   },
+   "medianLast": "2026-12-18",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 70,
+     "usd": 30274864,
+     "share": 24.5
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 103,
+     "usd": 26973663,
+     "share": 21.8
+    },
+    {
+     "area": "Outros",
+     "wallets": 97,
+     "usd": 22188428,
+     "share": 17.9
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 104,
+     "usd": 20150273,
+     "share": 16.3
+    },
+    {
+     "area": "Economia",
+     "wallets": 66,
+     "usd": 6641883,
+     "share": 5.4
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 100,
+     "usd": 6572564,
+     "share": 5.3
+    },
+    {
+     "area": "Cripto",
+     "wallets": 58,
+     "usd": 6085068,
+     "share": 4.9
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 74,
+     "usd": 2326253,
+     "share": 1.9
+    },
+    {
+     "area": "Espanha",
+     "wallets": 48,
+     "usd": 1621823,
+     "share": 1.3
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 47,
+     "usd": 793545,
+     "share": 0.6
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 27,
+     "usd": 52047,
+     "share": 0
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Luiz Inácio Lula da Silva win the 2026 Brazilian presidential election?",
+     "wallets": 98,
+     "usd": 6361175
+    },
+    {
+     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+     "wallets": 62,
+     "usd": 5103244
+    },
+    {
+     "title": "Will Yashar win the most seats in the 2026 Israeli legislative election?",
+     "wallets": 49,
+     "usd": 1919182
+    },
+    {
+     "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+     "wallets": 43,
+     "usd": 4487737
+    },
+    {
+     "title": "Will Republicans lose the Alaska, Iowa, Kansas, Maine, Michigan, Ohio, and Texas Senate seats?",
+     "wallets": 42,
+     "usd": 1923471
+    },
+    {
+     "title": "Will the Democrats win the Texas Senate race in 2026?",
+     "wallets": 42,
+     "usd": 1263061
+    },
+    {
+     "title": "Will Dan Sullivan win the Alaska Senate race in 2026?",
+     "wallets": 38,
+     "usd": 1472846
+    },
+    {
+     "title": "Will the Republicans win the Michigan Senate race in 2026?",
+     "wallets": 37,
+     "usd": 1211294
+    },
+    {
+     "title": "Jensen Huang announced resignation or removal by March 31, 2027?",
+     "wallets": 36,
+     "usd": 1702882
+    },
+    {
+     "title": "Will Jensen Huang rejoin NVIDIA by December 31, 2027?",
+     "wallets": 34,
+     "usd": 1663772
+    },
+    {
+     "title": "Will Likud win 30-34 seats in the 2026 Israeli legislative election?",
+     "wallets": 34,
+     "usd": 1204368
+    },
+    {
+     "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
+     "wallets": 33,
+     "usd": 811154
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 28280379
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 20364620
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 6847295
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 7549807
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 11591866
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 8571299
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 21317559
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 19157587
+    }
+   ],
+   "capped": 16
+  },
+  {
+   "label": "…nos dois lados",
+   "wallets": 395,
+   "active": 383,
+   "activePct": 97,
+   "silent": 12,
+   "silentPct": 3,
+   "elsewhere": 287,
+   "elsewherePct": 72.7,
+   "quiet14": 167,
+   "volume": 143030755,
+   "volumePerActive": 373448,
+   "redeemed": 96,
+   "redeemedBrUsd": 3561685,
+   "soldBrAfter": 265,
+   "spain": {
+    "wallets": 132,
+    "usd": 1809174
+   },
+   "medianLast": "2026-12-10",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 197,
+     "usd": 28543555,
+     "share": 20
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 242,
+     "usd": 27292343,
+     "share": 19.1
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 220,
+     "usd": 24784077,
+     "share": 17.3
+    },
+    {
+     "area": "Outros",
+     "wallets": 246,
+     "usd": 24401098,
+     "share": 17.1
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 292,
+     "usd": 15750923,
+     "share": 11
+    },
+    {
+     "area": "Economia",
+     "wallets": 162,
+     "usd": 12592885,
+     "share": 8.8
+    },
+    {
+     "area": "Cripto",
+     "wallets": 143,
+     "usd": 3583534,
+     "share": 2.5
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 152,
+     "usd": 2162847,
+     "share": 1.5
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 139,
+     "usd": 1936267,
+     "share": 1.4
+    },
+    {
+     "area": "Espanha",
+     "wallets": 132,
+     "usd": 1809174,
+     "share": 1.3
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 99,
+     "usd": 174052,
+     "share": 0.1
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 282,
+     "usd": 15451434
+    },
+    {
+     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+     "wallets": 113,
+     "usd": 4324615
+    },
+    {
+     "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+     "wallets": 104,
+     "usd": 8616028
+    },
+    {
+     "title": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+     "wallets": 85,
+     "usd": 1050315
+    },
+    {
+     "title": "Will David Lisnard win the 2027 French presidential election?",
+     "wallets": 80,
+     "usd": 618253
+    },
+    {
+     "title": "Will the Republicans win the Texas Senate race in 2026?",
+     "wallets": 78,
+     "usd": 1777724
+    },
+    {
+     "title": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+     "wallets": 73,
+     "usd": 354689
+    },
+    {
+     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
+     "wallets": 72,
+     "usd": 1281396
+    },
+    {
+     "title": "Will Yashar win the most seats in the 2026 Israeli legislative election?",
+     "wallets": 71,
+     "usd": 1909136
+    },
+    {
+     "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
+     "wallets": 71,
+     "usd": 1113231
+    },
+    {
+     "title": "Will the Democrats win the Michigan Senate race in 2026?",
+     "wallets": 71,
+     "usd": 939218
+    },
+    {
+     "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+     "wallets": 69,
+     "usd": 1389765
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 41286527
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 22595364
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 14530988
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 10902984
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 13237732
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 13373264
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 16673459
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 10430436
+    }
+   ],
+   "capped": 81
+  },
+  {
+   "label": "Baleias",
+   "wallets": 407,
+   "active": 388,
+   "activePct": 95.3,
+   "silent": 19,
+   "silentPct": 4.7,
+   "elsewhere": 299,
+   "elsewherePct": 73.5,
+   "quiet14": 153,
+   "volume": 245897548,
+   "volumePerActive": 633757,
+   "redeemed": 138,
+   "redeemedBrUsd": 10644827,
+   "soldBrAfter": 236,
+   "spain": {
+    "wallets": 117,
+    "usd": 3089461
+   },
+   "medianLast": "2026-12-14",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 187,
+     "usd": 53979508,
+     "share": 22
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 244,
+     "usd": 50830506,
+     "share": 20.7
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 235,
+     "usd": 41164065,
+     "share": 16.7
+    },
+    {
+     "area": "Outros",
+     "wallets": 252,
+     "usd": 40438240,
+     "share": 16.4
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 304,
+     "usd": 21187593,
+     "share": 8.6
+    },
+    {
+     "area": "Economia",
+     "wallets": 163,
+     "usd": 18857131,
+     "share": 7.7
+    },
+    {
+     "area": "Cripto",
+     "wallets": 143,
+     "usd": 9330462,
+     "share": 3.8
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 167,
+     "usd": 4742574,
+     "share": 1.9
+    },
+    {
+     "area": "Espanha",
+     "wallets": 117,
+     "usd": 3089461,
+     "share": 1.3
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 126,
+     "usd": 2087137,
+     "share": 0.8
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 72,
+     "usd": 190870,
+     "share": 0.1
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 300,
+     "usd": 20806725
+    },
+    {
+     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+     "wallets": 129,
+     "usd": 8603015
+    },
+    {
+     "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+     "wallets": 103,
+     "usd": 13653670
+    },
+    {
+     "title": "Will Yashar win the most seats in the 2026 Israeli legislative election?",
+     "wallets": 87,
+     "usd": 3245884
+    },
+    {
+     "title": "Will the Republicans win the Texas Senate race in 2026?",
+     "wallets": 81,
+     "usd": 2689310
+    },
+    {
+     "title": "Will Mary Peltola win the Alaska Senate race in 2026?",
+     "wallets": 81,
+     "usd": 2252310
+    },
+    {
+     "title": "Will the Republicans win the Michigan Senate race in 2026?",
+     "wallets": 77,
+     "usd": 1907087
+    },
+    {
+     "title": "Will David Lisnard win the 2027 French presidential election?",
+     "wallets": 75,
+     "usd": 1820160
+    },
+    {
+     "title": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
+     "wallets": 73,
+     "usd": 2231262
+    },
+    {
+     "title": "Will Republicans win Alaska, and lose Iowa, Kansas, Maine, Michigan, Ohio, and Texas?",
+     "wallets": 72,
+     "usd": 3125578
+    },
+    {
+     "title": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+     "wallets": 72,
+     "usd": 1566691
+    },
+    {
+     "title": "Jensen Huang announced resignation or removal by March 31, 2027?",
+     "wallets": 71,
+     "usd": 3355508
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 63925156
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 40715892
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 20560090
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 18227809
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 21212929
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 18576513
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 35047148
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 27632011
+    }
+   ],
+   "capped": 59
+  },
+  {
+   "label": "Carteiras novas sinalizadas",
+   "wallets": 232,
+   "active": 192,
+   "activePct": 82.8,
+   "silent": 40,
+   "silentPct": 17.2,
+   "elsewhere": 67,
+   "elsewherePct": 28.9,
+   "quiet14": 167,
+   "volume": 8053191,
+   "volumePerActive": 41944,
+   "redeemed": 34,
+   "redeemedBrUsd": 928422,
+   "soldBrAfter": 116,
+   "spain": {
+    "wallets": 11,
+    "usd": 60572
+   },
+   "medianLast": "2026-10-26",
+   "areas": [
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 177,
+     "usd": 1473135,
+     "share": 18.3
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 34,
+     "usd": 1438732,
+     "share": 17.9
+    },
+    {
+     "area": "Esporte",
+     "wallets": 33,
+     "usd": 1191022,
+     "share": 14.8
+    },
+    {
+     "area": "Economia",
+     "wallets": 20,
+     "usd": 1167491,
+     "share": 14.5
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 41,
+     "usd": 1087429,
+     "share": 13.5
+    },
+    {
+     "area": "Outros",
+     "wallets": 37,
+     "usd": 875162,
+     "share": 10.9
+    },
+    {
+     "area": "Cripto",
+     "wallets": 22,
+     "usd": 580232,
+     "share": 7.2
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 13,
+     "usd": 96052,
+     "share": 1.2
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 16,
+     "usd": 76509,
+     "share": 1
+    },
+    {
+     "area": "Espanha",
+     "wallets": 11,
+     "usd": 60572,
+     "share": 0.8
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 13,
+     "usd": 6854,
+     "share": 0.1
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 173,
+     "usd": 1448746
+    },
+    {
+     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+     "wallets": 12,
+     "usd": 206963
+    },
+    {
+     "title": "Will Republicans win Alaska and Michigan, and lose Iowa, Kansas, Maine, Ohio, and Texas?",
+     "wallets": 12,
+     "usd": 165214
+    },
+    {
+     "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+     "wallets": 11,
+     "usd": 440745
+    },
+    {
+     "title": "Will the Fed increase interest rates by 50+ bps after the October 2026 meeting?",
+     "wallets": 10,
+     "usd": 328645
+    },
+    {
+     "title": "Will Dan Sullivan win the Alaska Senate race in 2026?",
+     "wallets": 10,
+     "usd": 147812
+    },
+    {
+     "title": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
+     "wallets": 10,
+     "usd": 93953
+    },
+    {
+     "title": "Will the Democrats win the Texas Senate race in 2026?",
+     "wallets": 10,
+     "usd": 73010
+    },
+    {
+     "title": "2026 Balance of Power: D Senate, D House",
+     "wallets": 10,
+     "usd": 69658
+    },
+    {
+     "title": "Will the Democratic Party control the House after the 2026 Midterm elections?",
+     "wallets": 9,
+     "usd": 166979
+    },
+    {
+     "title": "Will Yashar win the most seats in the 2026 Israeli legislative election?",
+     "wallets": 9,
+     "usd": 161764
+    },
+    {
+     "title": "Will Flávio Bolsonaro win the second round of the 2026 Brazilian presidential election by 4–8%?",
+     "wallets": 9,
+     "usd": 14392
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 3532845
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 1099014
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 1548922
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 598728
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 379241
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 176272
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 470961
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 247208
+    }
+   ],
+   "capped": 5
+  },
+  {
+   "label": "…novas que só apostaram em Flávio",
+   "wallets": 108,
+   "active": 84,
+   "activePct": 77.8,
+   "silent": 24,
+   "silentPct": 22.2,
+   "elsewhere": 15,
+   "elsewherePct": 13.9,
+   "quiet14": 79,
+   "volume": 1167243,
+   "volumePerActive": 13896,
+   "redeemed": 0,
+   "redeemedBrUsd": 0,
+   "soldBrAfter": 22,
+   "spain": {
+    "wallets": 1,
+    "usd": 15454
+   },
+   "medianLast": "2026-10-25",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 5,
+     "usd": 381947,
+     "share": 32.7
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 79,
+     "usd": 359646,
+     "share": 30.8
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 6,
+     "usd": 133386,
+     "share": 11.4
+    },
+    {
+     "area": "Cripto",
+     "wallets": 4,
+     "usd": 131178,
+     "share": 11.2
+    },
+    {
+     "area": "Economia",
+     "wallets": 3,
+     "usd": 65252,
+     "share": 5.6
+    },
+    {
+     "area": "Outros",
+     "wallets": 6,
+     "usd": 41777,
+     "share": 3.6
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 6,
+     "usd": 38307,
+     "share": 3.3
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 79,
+     "usd": 358646
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 527378
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 30400
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 442628
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 8209
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 29050
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 2366
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 68871
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 58340
+    }
+   ],
+   "capped": 1
+  },
+  {
+   "label": "Amostra de carteiras comuns",
+   "wallets": 150,
+   "active": 131,
+   "activePct": 87.3,
+   "silent": 19,
+   "silentPct": 12.7,
+   "elsewhere": 87,
+   "elsewherePct": 58,
+   "quiet14": 81,
+   "volume": 4054367,
+   "volumePerActive": 30949,
+   "redeemed": 19,
+   "redeemedBrUsd": 5796,
+   "soldBrAfter": 50,
+   "spain": {
+    "wallets": 25,
+    "usd": 83216
+   },
+   "medianLast": "2026-11-14",
+   "areas": [
+    {
+     "area": "Esporte",
+     "wallets": 48,
+     "usd": 1759325,
+     "share": 43.4
+    },
+    {
+     "area": "Outros",
+     "wallets": 60,
+     "usd": 748599,
+     "share": 18.5
+    },
+    {
+     "area": "Guerra e geopolítica",
+     "wallets": 58,
+     "usd": 452424,
+     "share": 11.2
+    },
+    {
+     "area": "Cripto",
+     "wallets": 39,
+     "usd": 404433,
+     "share": 10
+    },
+    {
+     "area": "Política dos EUA",
+     "wallets": 43,
+     "usd": 337861,
+     "share": 8.3
+    },
+    {
+     "area": "Economia",
+     "wallets": 28,
+     "usd": 116144,
+     "share": 2.9
+    },
+    {
+     "area": "Espanha",
+     "wallets": 25,
+     "usd": 83216,
+     "share": 2.1
+    },
+    {
+     "area": "Outras eleições",
+     "wallets": 26,
+     "usd": 77729,
+     "share": 1.9
+    },
+    {
+     "area": "Brasil (eleição 2026)",
+     "wallets": 102,
+     "usd": 47303,
+     "share": 1.2
+    },
+    {
+     "area": "Cultura e tecnologia",
+     "wallets": 18,
+     "usd": 25761,
+     "share": 0.6
+    },
+    {
+     "area": "Brasil (outros mercados)",
+     "wallets": 15,
+     "usd": 1571,
+     "share": 0
+    }
+   ],
+   "topEvents": [
+    {
+     "title": "Will Flávio Bolsonaro win the 2026 Brazilian presidential election?",
+     "wallets": 101,
+     "usd": 45838
+    },
+    {
+     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+     "wallets": 24,
+     "usd": 22910
+    },
+    {
+     "title": "Will the Republican Party control the Senate after the 2026 Midterm elections?",
+     "wallets": 19,
+     "usd": 21199
+    },
+    {
+     "title": "Will Lionel Messi win the 2026 Ballon d'Or?",
+     "wallets": 19,
+     "usd": 13489
+    },
+    {
+     "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+     "wallets": 17,
+     "usd": 52651
+    },
+    {
+     "title": "Will the Republicans win the Texas Senate race in 2026?",
+     "wallets": 17,
+     "usd": 7607
+    },
+    {
+     "title": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+     "wallets": 14,
+     "usd": 61946
+    },
+    {
+     "title": "2026 Balance of Power: R Senate, R House",
+     "wallets": 13,
+     "usd": 27196
+    },
+    {
+     "title": "Will Republicans win Alaska, Kansas, Maine, Ohio, and Texas, and lose Iowa and Michigan?",
+     "wallets": 13,
+     "usd": 21947
+    },
+    {
+     "title": "Will Marine Le Pen win the 2027 French presidential election?",
+     "wallets": 11,
+     "usd": 32064
+    },
+    {
+     "title": "Will the Democrats win the Michigan Senate race in 2026?",
+     "wallets": 11,
+     "usd": 28660
+    },
+    {
+     "title": "Will Likud win 25-29 seats in the 2026 Israeli legislative election?",
+     "wallets": 11,
+     "usd": 25387
+    }
+   ],
+   "weeks": [
+    {
+     "week": 0,
+     "from": "2026-10-25",
+     "usd": 647509
+    },
+    {
+     "week": 1,
+     "from": "2026-11-01",
+     "usd": 512496
+    },
+    {
+     "week": 2,
+     "from": "2026-11-08",
+     "usd": 506519
+    },
+    {
+     "week": 3,
+     "from": "2026-11-15",
+     "usd": 356182
+    },
+    {
+     "week": 4,
+     "from": "2026-11-22",
+     "usd": 464881
+    },
+    {
+     "week": 5,
+     "from": "2026-11-29",
+     "usd": 478705
+    },
+    {
+     "week": 6,
+     "from": "2026-12-06",
+     "usd": 746091
+    },
+    {
+     "week": 7,
+     "from": "2026-12-13",
+     "usd": 341984
+    }
+   ],
+   "capped": 3
+  }
+ ]
+}
